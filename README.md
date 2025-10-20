@@ -1,6 +1,14 @@
 # Patient Health Record Retrieval using Face Recognition
 
+[![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://python.org)
+[![Django](https://img.shields.io/badge/Django-3.2.3-green.svg)](https://djangoproject.com)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.0-orange.svg)](https://tensorflow.org)
+[![OpenCV](https://img.shields.io/badge/OpenCV-4.5.2-red.svg)](https://opencv.org)
+[![License](https://img.shields.io/badge/License-BTech%20Project-yellow.svg)](LICENSE)
+
 A Django-based web application that uses deep learning and face recognition technology to securely retrieve patient health records. The system uses Transfer Learning with TensorFlow's Inception v3 model to identify patients and provide instant access to their medical information.
+
+> **🎓 B.Tech Final Year Project** | **🏥 Healthcare Technology** | **🤖 AI/ML Application**
 
 ## 🎯 Project Overview
 
